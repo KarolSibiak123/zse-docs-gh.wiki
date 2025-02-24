@@ -23,3 +23,4 @@ python3 -m pydoc -w MojaKlasa
 
 python3 -m pydoc -w MojModul/MojaKlasa
 Wynik
+![Zrzut ekranu z 2025-02-24 12-59-30](https://github.com/user-attachments/assets/5d1cef23-9bdf-4eef-9720-faf0588dc97d)
