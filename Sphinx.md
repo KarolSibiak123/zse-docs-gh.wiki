@@ -17,3 +17,5 @@ sphinx-build -b [format] [sourcedir] [builddir]
 
 sphinx-build -b html katalogKlas mojaDokumentacja
 Wynik
+
+![Zrzut ekranu z 2025-03-03 12-49-33](https://github.com/user-attachments/assets/86e98155-7da6-4692-8423-ead93064740b)
